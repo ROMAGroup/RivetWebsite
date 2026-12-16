@@ -1,0 +1,20 @@
+name: ci
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+jobs:
+  repo-standard:
+    uses: ROMAGroup/DevelopmentHandbook/.github/workflows/repo-standard.yml@main
+  budget:
+    needs: [repo-standard]
+    if: ${{ !cancelled() }}
+    permissions:
+      actions: read
+      contents: read
+    uses: ROMAGroup/DevelopmentHandbook/.github/workflows/ci-budget.yml@main

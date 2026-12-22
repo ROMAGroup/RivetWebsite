@@ -4,17 +4,11 @@ The public website for Rivet, ROMA's engineering intelligence GitHub App
 (RivetGA). It tells people what Rivet does and how to install it. The app
 itself lives in [ROMAGroup/Rivet](https://github.com/ROMAGroup/Rivet).
 
-Org context: read https://github.com/ROMAGroup/About/blob/main/AGENTS.md first.
-How to work: follow https://github.com/ROMAGroup/DevelopmentHandbook/blob/main/AGENTS.md
-in this repo, including its web pages (areas/web.md, areas/ui.md). Rules below
-only add to or override it.
-Cross-repo rules: https://github.com/ROMAGroup/About/blob/main/working-across-repos.md
-Every PR: run Rivet's change passport first ([rivet.md](https://github.com/ROMAGroup/DevelopmentHandbook/blob/main/standards/rivet.md)), then
-review it with a fresh subagent, record the verdict and merge with the handbook's
-`tools/merge_pr.py` ([review-before-merge.md](https://github.com/ROMAGroup/DevelopmentHandbook/blob/main/standards/review-before-merge.md)).
-
-This file is the single source of truth for agent instructions in this repo.
-`CLAUDE.md` and `GEMINI.md` only import it. Edit this file, never those two.
+How ROMA works: read
+https://github.com/ROMAGroup/DevelopmentHandbook/blob/main/AGENTS.md first. It is
+enough to start, and says when to open more. This file adds to it.
+Only this file holds agent instructions here; `CLAUDE.md` and `GEMINI.md`
+import it.
 
 ## Status
 No site yet: a README, the licence and the Rivet logo in `assets/`.
